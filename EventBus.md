@@ -17,7 +17,7 @@ The Unipept Web Components provide an EventBus that can be used to subscribe to 
     * `datasets: PeptideContainer[]`: A list of all datasets that are currently selected by the user.
 
 You can listen to these events by importing the global `EventBus` and using the following method: 
-```javascript
+```typescript
 EventBus.$on('activate-dataset', (dataset: PeptideContainer) => {
     console.log("A dataset has been selected!");
     console.log(dataset);
