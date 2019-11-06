@@ -18,7 +18,7 @@ The Unipept Web Components provide an EventBus that can be used to subscribe to 
 
 You can listen to these events by importing the global `EventBus` and using the following method: 
 ```javascript
-EventBus.$on('activate-dataset', (dataset) => {
+EventBus.$on('activate-dataset', (dataset: PeptideContainer) => {
     console.log("A dataset has been selected!");
     console.log(dataset);
 });
