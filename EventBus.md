@@ -2,6 +2,8 @@ The Unipept Web Components provide an EventBus that can be used to subscribe to 
 
 * `activate-dataset`: Fired when the user selects a new dataset to be the active one (the one that's currently being summarised by visualisations).
     * `dataset: PeptideContainer`: The dataset that should be activated.
+* `delete-dataset`: Fired when the user removes a dataset that's locally stored in the browser.
+    * `dataset: PeptideContainer`: The dataset that's removed from local (or session) storage.
 * `deselect-dataset`: Fired when the user removes a dataset from his selection.
     * `dataset: PeptideContainer`: The dataset that was deselected.
 * `select-dataset`: Fired when the user adds a dataset to his selection.
