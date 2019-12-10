@@ -4,11 +4,11 @@ The CreateDatasetCard provides the user with a form for creating a new Assay, ba
 ## create-assay
 Fired after creation of a new assay by the user.
 
-Arguments:
+**Arguments**:
 * assay: Assay &rarr; The assay that was created by the user.
 
 ## store-assay
 Fired after creation of a new assay by the user, in the event that he also chose to persistently store the assay.
 
-Arguments:
+**Arguments**:
 * assay: Assay &rarr; The assay that was created by the user and that should be persistently stored.
