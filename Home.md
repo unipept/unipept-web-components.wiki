@@ -3,8 +3,4 @@ Welcome to the Unipept Web Components wiki! This wiki serves as a source of info
 # Getting started
 
 # Documentation
-## Dataset
-* [CreateDatasetCard](CreateDatasetCard)
-* [LoadLocalDatasetCard](LoadLocalDatasetCard)
-* [LoadPrideDatasetCard](LoadPrideDatasetCard)
-* [LoadSampleDatasetCard](LoadSampleDatasetCard)
+Documentation is available for the components provided by this package. Run `npm run docs` in the repository root folder and navigate to "http://localhost:6060" to check out the generated docs.
